@@ -40,7 +40,7 @@ sudo ln -sf "/Applications/Diffusion Studio.app/Contents/Resources/cli/bin/dapi"
 ## 導入
 
 ```sh
-npx skills add <owner>/reel -g
+npx skills add 884js/reel -g
 ```
 
 `-g` でユーザー全体に入る。特定のエージェントだけなら `-a codex` のように指定する。
