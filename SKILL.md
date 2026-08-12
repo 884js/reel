@@ -27,13 +27,19 @@ command -v dapi
 
 無ければ [references/install.md](references/install.md) を読んで導入を案内する。**勝手に入れない。**
 
-## 1. 型を決める
+## 1. 型とブランド情報を読む
 
-ユーザーの型は `~/.config/reel/patterns/` に貯まる。`<id>.md`（仕様）と `<id>.tsx`（雛形）の対。
+ユーザーの資産は `~/.config/reel/` に貯まる。スキルの外なので更新しても消えない。
 
 ```sh
-ls ~/.config/reel/patterns/
+ls ~/.config/reel/patterns/   # 型（どう見せるか）
+ls ~/.config/reel/brands/     # 事実（何を言えるか）
 ```
+
+題材に対応する `brands/<id>.md` があれば読む。**テロップはそこに書かれた事実の範囲で書く。**
+詳細は [references/brand.md](references/brand.md)。
+
+型は `<id>.md`（仕様）と `<id>.tsx`（雛形）の対。
 
 判断はこの順:
 
@@ -66,6 +72,9 @@ ls ~/.config/reel/patterns/
 - 素材側の問題（アスペクト比の不一致、無音クリップ、解像度不足、色味の差）
 - 推測で書いた箇所と、その代案
 - 型に対して素材が足りない場合、**どの絵が不足しているか**（撮影指示になる）
+
+**要確認の答えをもらったら `~/.config/reel/brands/<id>.md` に追記する。**
+次回から聞かなくて済む。追記したことはユーザーに伝える。
 
 ## 4. 組む
 
